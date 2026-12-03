@@ -1,8 +1,8 @@
 class Sparekey < Formula
   desc "Let an AI agent unlock your Mac, do its work, and lock it again"
   homepage "https://github.com/yoonpooh/sparekey"
-  url "https://github.com/yoonpooh/sparekey/archive/refs/tags/v0.3.16.tar.gz"
-  sha256 "a53d1254a7020b4388b2fe1091c87c1b91d4ef634d049657cd135f946cb3c316"
+  url "https://github.com/yoonpooh/sparekey/archive/refs/tags/v0.3.17.tar.gz"
+  sha256 "4571026250d959e5eaaded1fb38b93bbeba98812fffac539aa72cd6bddadcc1c"
   license "MIT"
 
   depends_on macos: :ventura
